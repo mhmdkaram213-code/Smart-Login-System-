@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <title>Login</title>
+</head>
+<body>
+    <div class="groupcontainer p-5  mt-5">
+        <h1 class="text-center">Smart Login System</h1>
+        <input id="signUpName" class="form-control my-3 d-none" placeholder="Enter your name" type="text">
+        <input id="signUpEmail" class="form-control my-3" placeholder="Enter your email" type="text">
+        <input id="signUpPassword" class="form-control my-3" placeholder="Enter your password" type="password">
+        <button id="signInButton" onclick="addOldUser()"  class="btn btn-outline-info w-100 my-3 d-block">Login</button>
+        <button id="signUpButton" onclick="addNewUser()" class="btn btn-outline-info w-100 my-3 d-none">Sign Up</button>
+        <p id="message" class="text-center mt-2"></p>
+        <p id="signUp" class="text-white text-center d-block">Don’t have an account? <a onclick="newUser()" class="text-white">Sign Up</a></p>
+        <p id="signIn" class="text-white text-center d-none">You have an account? <a onclick="oldUser()" class="text-white">Signin</a></p>
+    </div>
+    <nav class="navbar d-none navbar-expand-lg navbar-dark group">
+    <div class="container">
+    <a class="navbar-brand" href="#">SMART LOGIN</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto ms-auto ">
+        <li class="nav-item "><a class="nav-link btn btn-outline-warning " href="/" onclick="logout()">Logout</a></li>
+    </ul>
+    </div>
+    </div>
+    </nav>
+    <div id="groupData" class="container h-100 d-flex justify-content-center align-items-center py-5 my-5"></div>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/main.js"></script>
+</body>
+</html>
